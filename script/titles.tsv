@@ -1,0 +1,13 @@
+# Stage title cards burned into the end of each stage movie (white kanji on black, x 102-218, y 98-139).
+# movie<TAB>first frame<TAB>end frame (exclusive)<TAB>Japanese<TAB>English. Frames = stream frame numbers (ffmpeg index + 1).
+STG01	331	421	始動	ACTIVATION
+STG02	526	616	宿敵	ARCHENEMY
+STG03	458	541	脅威	MENACE
+STG05	481	571	追撃	PURSUIT
+STG06	466	556	苦闘	STRUGGLE
+STG07	511	601	強襲	ASSAULT
+STG08	466	556	追撃	PURSUIT
+STG09	496	586	恐怖	TERROR
+STG10	481	571	謀略	CONSPIRACY
+STG11	511	601	覚醒	AWAKENING
+STG12A	616	706	脱出	ESCAPE

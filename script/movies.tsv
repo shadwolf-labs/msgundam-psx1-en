@@ -1,0 +1,63 @@
+# Movie subtitles. movie<TAB>start s<TAB>end s<TAB>Japanese (consensus: Whisper large-v2, large-v3, kotoba, anime)<TAB>English<TAB>note
+# Times = seconds in the movie (15 frames a second). English: "|" forces a line break. tools/moviesubs.py reads this.
+ALLDEMO	0.0	6.4	宇宙世紀。それは人類が宇宙に生存の場を広げた時代。	The Universal Century: an age in which mankind spread its living space out into the cosmos.	
+ALLDEMO	7.3	15.0	地球の周りには数百基のコロニーが浮かび、そこは人類の第二の故郷となっていった。	Hundreds of space colonies floated around the Earth, and they became humanity's second home.	
+ALLDEMO	16.3	25.3	時に宇宙世紀0079、地球から最も遠い宇宙都市サイド3はジオン公国を名乗り、	In the year U.C. 0079, Side 3, the space city farthest from Earth, proclaimed itself the Principality of Zeon	
+ALLDEMO	25.4	28.8	地球連邦政府に独立戦争を挑んできた。	and launched a war of independence against the Earth Federation.	
+ALLDEMO	30.5	39.5	開戦後、わずか1ヶ月にして総人口の半分が死に、人々は自らの行為に恐怖した。	In just one month of war, half of the total population perished. People trembled in fear at their own deeds.	
+ALLDEMO	40.5	43.5	そして8ヶ月余りが過ぎた。	Eight more months have passed since then.	
+STG01	2.6	10.1	連邦は膠着化した戦局を打開すべく、ここサイド7で極秘作戦を遂行していた。	To break the stalemate in the war, the Federation was carrying out a top-secret operation here at Side 7.	
+STG01	10.8	17.3	しかし戦いは人々の運命を思いもよらぬ方向へ導くのだった。	But the battle would lead people's destinies in directions no one could have imagined.	
+STG02	14.7	21.1	地球の連邦軍本部へ向かうため、大気圏突入を開始したホワイトベース。	White Base begins its atmospheric entry, bound for Federation Forces headquarters on Earth.	split of one Whisper segment
+STG02	21.3	24.9	そのわずかな隙をついて攻撃を仕掛ける敵。	The enemy strikes in that brief moment of vulnerability.	
+STG02	25.5	30.0	刻々と迫るタイムリミットの中、赤いモビルスーツが激しく迫る。	As the time limit draws closer by the second, a red mobile suit closes in fiercely.	v2 heard 閃光; v3+kotoba 迫る
+STG02	30.0	34.8	奴こそは、人呼んで赤い彗星のシャア。	He is the one they call the Red Comet: Char!	
+STG03	14.5	20.1	シャアの罠にはまり、ホワイトベースはジオンの勢力圏に降下してしまう。	Caught in Char's trap, White Base descends into territory held by Zeon.	split of one segment
+STG03	20.3	23.4	すかさず襲いかかるジオン地上軍。	The Zeon ground forces attack at once.	
+STG03	24.1	30.2	重力に縛られた戦いの中、強力な敵の新型モビルスーツが姿を現した。	In a battle bound by gravity, a powerful new enemy mobile suit appears.	
+STG05	14.6	19.9	地球の支配権をかけたオデッサの戦いの火蓋が切って落とされた。	The Battle of Odessa, fought for control of the Earth, has begun.	v2's lone "オデッサ" was the start of this line
+STG05	20.5	25.8	激烈を極める戦闘の中、ホワイトベースに迫る3体のモビルスーツ。	In the thick of the fiercest fighting, three mobile suits close in on White Base.	
+STG05	26.1	31.6	その3つの影が1つになるとき、黒い三連星の悪夢がよみがえる。	When those three shadows become one, the nightmare of the Black Tri-Stars returns.	
+STG06	13.6	19.3	南米の連邦軍本部を目指し、ホワイトベースは大西洋を渡る。	White Base crosses the Atlantic, heading for Federation headquarters in South America.	v2's "第1話 水面下の敵" was a misheard start
+STG06	19.9	26.2	その行く手を阻む水面下の敵、迎撃のため水中に身を投じるガンダム。	An enemy beneath the waves blocks its path. To intercept, the Gundam plunges into the sea.	
+STG06	26.4	30.8	かつてない戦場で鋼鉄の爪がガンダムに迫る。	On a battlefield like no other, claws of steel close in on the Gundam.	
+STG07	12.5	20.0	ホワイトベースは、アマゾンの地下深くに作られた地球連邦軍本部、ジャブローへ到着した。	White Base reaches Jaburo, the Federation Forces headquarters built deep beneath the Amazon.	
+STG07	20.5	24.0	しかし、そこもまた安息の地ではなかった。	But even there, there was no rest to be found.	
+STG07	24.7	27.6	赤いモビルスーツが再び地を駆けるとき、	When the red mobile suit races across the land again,	
+STG07	27.6	31.7	そこは炎に包まれ、味方は恐怖に叫ぶ。	it is wreathed in flames, and our forces cry out in terror:	
+STG07	32.2	34.0	奴が帰ってきたと。	"He's back!"	
+STG08	12.2	17.2	ホワイトベースはジャブローを飛び立ち、再び宇宙へ帰ってきた。	White Base lifts off from Jaburo and returns to space once more.	
+STG08	17.7	20.4	静寂に包まれた暗黒の世界。	A world of darkness, wrapped in silence.	
+STG08	21.0	26.7	しかし、その闇を切り裂き敵の砲が火を吹くとき、人々は思い知る。	But when enemy guns tear through that darkness, everyone realizes	方 = 砲 (guns), from context
+STG08	26.7	30.6	紛れもなくここも戦場なんだと。	that this, too, is without doubt a battlefield.	
+STG09	13.7	19.2	宇宙要塞ソロモンを攻略するため、連邦軍が侵攻を開始した。	The Federation Forces launch their assault to capture the space fortress Solomon.	
+STG09	19.6	22.7	血路を開かんと出撃するガンダム。	The Gundam sorties to cut a path through.	血路 heard only by anime-whisper; the others 結露 (no sense)
+STG09	22.9	26.2	ミサイルが飛び、ビームの斉射が唸る。	Missiles fly and beam salvos roar.	斉射: kotoba/v3 正射/製射
+STG09	26.7	32.2	人が自らの命を燃やした戦いが今始まろうとしていた。	A battle in which people burn their very lives is about to begin.	
+STG10	13.1	20.4	掃討作戦に就いたホワイトベースは敵を追い、暗礁宙域テキサスゾーンへ入っていった。	Assigned to a mop-up operation, White Base pursues the enemy into the Texas Zone, a sea of space debris.	総統/相当 = 掃討 from context
+STG10	21.2	24.0	時が凍てついた、見捨てられた空間。	A forsaken space where time stands frozen.	
+STG10	24.8	28.4	しかし、その暗闇に潜むのはマクベの野望。	But lurking in that darkness is M'Quve's ambition.	
+STG10	28.5	30.3	マクベは笑う。	M'Quve laughs:	
+STG10	30.3	31.8	我、勝てりと!	"Victory is mine!"	カテリート = 勝てり (all four models)
+STG11	14.3	18.0	ニュータイプとは人の革新だったはずである。	Newtypes were supposed to be the next step forward for humanity.	確信 = 革新 (the series' phrase)
+STG11	18.5	23.6	しかし時代の流れは容赦なく彼らの運命を飲み込んでいく。	But the tide of the times mercilessly swallows up their destinies.	
+STG11	24.5	26.1	ガンダムとエルメス。	The Gundam and the Elmeth.	
+STG11	26.5	29.8	それぞれを駆る2人の思惟が重なる時、	When the minds of the two pilots touch,	思惟 (shii, thought) from context
+STG11	30.1	33.9	魂の共鳴が悲劇の始まりを告げる。	the resonance of their souls heralds the start of a tragedy.	
+STG12A	13.1	14.7	決戦である。	The final battle.	
+STG12A	15.4	24.1	連邦軍はジオン公国の最終防衛拠点、ア・バオア・クー攻略を目指し、星一号作戦を発動した。	The Federation Forces launch Operation Star One to take A Baoa Qu, the Principality of Zeon's last line of defense.	
+STG12A	25.3	31.9	そしてアムロ・レイもまた、自らの宿敵シャア・アズナブルとの決着をつけようとしていた。	And Amuro Ray, too, was about to settle the score with his archrival, Char Aznable.	v2 split this line wrongly
+STG12A	32.5	40.0	それは、同じニュータイプとして覚醒しながら、戦いの中で出会った者同士の宿命であった。	It was the fate of two men who had awakened as Newtypes, yet met each other in battle.	
+ENDING	8.8	11.2	アムロ!応答しろ!無事か?	Amuro! Respond! Are you all right?	consensus 2026-12-22 (5 models x 4 versions: v2 元師匠/元次郎, v3/turbo/kotoba/anime 落としろ = 'otoshiro' -> 応答しろ, radio call; all 無事か)
+ENDING	13.3	15.0	大丈夫なの?アムロ!	Are you okay? Amuro!	
+ENDING	16.9	19.0	アムロ!そのまま真っ直ぐだ!	Amuro! Keep going straight!	
+ENDING	21.5	25.6	アムロ!本当に良かった...	Amuro! Thank goodness...	
+ENDING	25.6	28.2	アムロ!分かるか?ここだ!	Amuro! Can you see? Over here!	
+ENDING	29.5	30.0	アムロ!	Amuro!	
+ENDING	30.0	32.0	みんな無事よ!アムロ!	Everyone's safe! Amuro!	
+ENDING	34.8	37.2	アムロ兄ちゃん!こっちこっち!	Big brother Amuro! Over here, over here!	
+ENDING	42.3	47.0	ごめんよ。まだ僕には帰れるところがあるんだ。	I'm sorry. I still have a place I can return to.	split of one segment
+ENDING	47.2	49.2	こんなに嬉しいことはない。	There's nothing that could make me happier.	
+ENDING	49.8	54.1	分かってくれるよね?ララにはいつでも会いに行けるから。	You understand, don't you? I can go and see Lalah anytime.	
+ENDING	56.5	60.5	この日、宇宙世紀0080。	This day, U.C. 0080.	split of one segment
+ENDING	60.6	71.2	この戦いの後、地球連邦政府とジオン共和国の間に終戦協定が結ばれた。	After this battle, an armistice was signed between the Earth Federation and the Republic of Zeon.	
