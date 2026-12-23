@@ -67,3 +67,13 @@ real patcher (e.g. Delta Patcher) before release would need the user's OK to dow
   change). Repo created: https://github.com/shadwolf-labs/msgundam-psx1-en (push only when the user says done).
 - Delta Patcher check (tools/deltapatcher_test.ps1, D:\Claude\Delta Patcher): run minimised, window not found;
   to rerun with a visible window when the user isn't using the PC. test_t5's Track 01 = the release build (same MD5).
+
+## 2026-12-22 - v1.0 released
+- User: release as v1.0; "ANEW" (pause menu, the game's own English = start the stage again) left as is.
+- Patch checked with the real Delta Patcher (D:\Claude\Delta Patcher): result MD5 a745b73f... = the English disc.
+- Pushed to https://github.com/shadwolf-labs/msgundam-psx1-en, release v1.0 with
+  Mobile.Suit.Gundam.Japan.Track.01.English.1.0.xdelta (downloaded copy identical).
+- Cleaned up (user's request): captures/, extracted disc files and analysis output deleted. Kept: original disc,
+  the patched disc test_t5/ (same as v1.0), work/release/ (patch + checksums), script/MSGundam_script.xlsx.
+  To rebuild: tools/disc.py extracts work/disc again.
+- Note for Gundam 2.0: same tools; 黒い三連星 = Black Tri-Stars.
