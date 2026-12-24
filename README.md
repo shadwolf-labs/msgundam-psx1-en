@@ -3,6 +3,8 @@
 An English fan translation of *Kidou Senshi Gundam* (機動戦士ガンダム, Bandai, 1995, SLPS-00035) for the Sony
 PlayStation, by **shadwolf-labs**.
 
+**Also known as:** Kidou Senshi Gundam. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
